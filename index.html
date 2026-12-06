@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Witness privacy policy · Hayden Howard</title>
+  <style>
+    :root { color-scheme: light dark; font: 100%/1.6 system-ui, sans-serif; }
+    body { max-width: 43rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1, h2 { line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    a { text-underline-offset: 0.18em; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Witness privacy policy</h1>
+  <p>December 2026 · Witness for Mac, iPhone, and iPad</p>
+  <p>Hayden Howard develops Witness. Opening a passage and choosing <strong>Compare locally</strong> process the text on your device. <strong>Draft &amp; Verify</strong> uses the AI provider you configure. Sending a passage is a separate choice.</p>
+
+  <h2>Text you select</h2>
+  <p>Witness receives the text the source app or shortcut supplies. Local comparison uses that text and the proposed revision you enter. On Mac, the clipboard and text-file commands read the items you ask them to review. Witness has no account system, advertising SDK, tracking SDK, or developer-operated server that receives your reviews.</p>
+
+  <h2>When you send text to an AI provider</h2>
+  <p>A cloud review sends the passage, review instructions, and, as the review proceeds, extracted claims, proposed revisions, and validation or repair findings. Astra generates or repairs the draft. Sol validates it. A review can make several requests. The provider authenticates them with your provider API key, receives ordinary connection information such as your IP address, and may associate requests and charges with your provider account.</p>
+  <p>The recipient is the HTTPS endpoint shown before you send. The default, OpenRouter, routes the request to an upstream AI provider. OpenRouter records the model, time, token counts and response time for billing, account activity reports and model rankings. It can derive your approximate region from your IP address to operate, secure and analyze its service. Its logging and product-improvement settings control whether it saves or uses your prompts and responses. It also samples prompts for topic rankings, and safety or legal requirements can trigger retention. Upstream providers have their own terms. <a href="https://openrouter.ai/docs/guides/privacy/data-collection">OpenRouter data collection</a> · <a href="https://openrouter.ai/privacy/">OpenRouter privacy policy</a> · <a href="https://openrouter.ai/docs/guides/privacy/provider-logging">Upstream provider policies</a>.</p>
+  <p>If you use OpenAI directly, its standard abuse-monitoring logs can include prompts and responses for up to 30 days, subject to safety and legal exceptions. OpenAI disables training on API inputs and outputs by default. An eligible organization’s owner can turn on data sharing for model improvement. If you enter another compatible endpoint, its operator and any service it uses handle your review. Check the recipient’s retention and training terms and your account settings before sending confidential text. <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API data controls</a> · <a href="https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai">OpenAI account sharing options</a>.</p>
+
+  <h2>Storage and deletion</h2>
+  <p>Witness keeps the provider address and API key in Keychain. On iPhone and iPad, the app and its action extension share access to that credential on the device. Choose <strong>Provider settings → Disconnect</strong> to remove it from Witness. You can also revoke the key through the provider.</p>
+  <p>Choosing <strong>Save review</strong> writes a record to the app’s local storage. A record can include the original text, proposed revision, findings, and model information. It stays there until you delete it in <strong>Saved reviews</strong> or remove its stored data. Device or computer backups may retain earlier copies under your backup settings.</p>
+  <p>Copying, exporting, or returning text to another app puts it under that destination’s controls. Deleting the local record or disconnecting the key does not recall a copy you shared or a request the provider already received. Contact the provider about its stored copies. You can continue to use local comparison after disconnecting.</p>
+
+  <h2>Privacy questions</h2>
+  <p>Email <a href="mailto:howardhayden@tuta.io">Hayden Howard</a> with questions or privacy requests. Include the app version if it helps. Keep passages and API keys out of support messages. A support email supplies your return address and the information you choose to include so the developer can respond.</p>
+</main>
+</body>
+</html>
